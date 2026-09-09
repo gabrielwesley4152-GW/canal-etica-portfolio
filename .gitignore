@@ -1,0 +1,20 @@
+# Credenciais e configuração local — nunca versionar
+.env
+.env.*
+!.env.example
+
+# Dependências do Composer (reconstruídas com `composer install`)
+/vendor/
+
+# Templates .docx reais (contêm identidade visual/dados de cada empresa)
+*_TEMPLATE.docx
+*_Template.docx
+
+# Arquivos de sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs locais
+*.log
