@@ -51,14 +51,7 @@ VALUES ('Administrador', 'admin', '<hash_gerado>', 'admin@seudominio.com', 'Toda
 
 ## Templates de documento (.docx)
 
-Os templates reais usados em produção não fazem parte deste repositório (contêm identidade visual e dados específicos do cliente original). Para usar a geração de documentos, crie seus próprios arquivos `.docx` na raiz do projeto, usando marcadores entre colchetes que serão substituídos automaticamente pelo `tratativa.php`:
-
-| Arquivo esperado | Marcadores usados |
-|---|---|
-| `RQ_1144_TEMPLATE.docx` | `[PROCESSO]`, `[DATA]`, `[HORA]`, `[RESPONSAVEL]`, `[CARGO]`, `[SETOR]`, `[DATA_ENC]`, `[U1]`…`[U4]`, `[SIM_1]`/`[NAO_1]` … `[SIM_15]`/`[NAO_15]` |
-| `RQ_1145_TEMPLATE.docx` | `[PROCESSO]`, `[DATA_EMISSAO]`, `[INVESTIGADOR]`, `[DENUNCIANTE]`, `[DENUNCIADO]`, `[PROTOCOLO]`, `[SINTESE]`, `[PROVAS]`, `[JUSTIFICATIVA]`, `[COMP_SIM]`/`[COMP_NAO]`/`[COMP_PARCIAL]`, `[PEN_ADVERT]`/`[PEN_SUSP]`/`[PEN_JUSTA_CAUSA]`/`[PEN_ARQUIV]`, entre outros — veja `tratativa.php` para a lista completa. |
-| `DQ_1145_TEMPLATE.docx` | `[PROCESSO]`, `[DATA]`, `[HORA]`, `[INVESTIGADOR]`, `[DEPOENTE]`, `[CARGO]`, `[SETOR]`, `[R1]`…`[R4]`, `[U1]`…`[U4]` |
-| `DQ_1149_TEMPLATE.docx` | Igual ao `DQ_1145`, mais `[DATA_FATO]` |
+Os templates reais usados em produção não fazem parte deste repositório (contêm identidade visual e dados específicos do cliente original). O fluxo de apuração espera 4 arquivos `.docx` na raiz do projeto (checklist, termos de oitiva e relatório conclusivo), cada um com seus próprios marcadores entre colchetes (ex: `[PROCESSO]`, `[DATA]`) que são substituídos automaticamente pelo `tratativa.php` — veja esse arquivo para a lista completa de marcadores esperados por template.
 
 ## Estrutura de pastas
 
