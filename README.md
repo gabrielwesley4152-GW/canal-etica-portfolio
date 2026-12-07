@@ -6,6 +6,10 @@ Sistema web para recebimento anônimo de denúncias de assédio e irregularidade
 
 ![Diagrama: da denúncia anônima ao relatório conclusivo](docs/diagrama.svg)
 
+## O problema
+
+A Lei 14.457/2022 exige que empresas com CIPA tenham procedimentos para receber e apurar denúncias de assédio. A empresa precisava de um canal em que o colaborador denunciasse sem se identificar e de um fluxo para apurar, documentar e registrar cada caso.
+
 ## Funcionalidades
 
 - Formulário público de denúncia anônima, com proteção anti-spam (honeypot, limite de tempo de preenchimento, rate limit por IP) e sem qualquer coleta de identificação do denunciante.
@@ -81,6 +85,12 @@ Os templates reais usados em produção não fazem parte deste repositório (con
 - Use um usuário de banco de dados dedicado com privilégios restritos à base da aplicação — nunca o usuário `root`.
 - Sirva o sistema sempre via HTTPS.
 
-## Licença
+## Uso
 
-Este projeto é disponibilizado para fins de portfólio/estudo. Ajuste conforme a licença que desejar aplicar.
+Código publicado como portfólio: pode ser lido e estudado à vontade. Para usar numa empresa, fale comigo.
+
+---
+
+Quer um sistema parecido para a sua empresa? **[Fale comigo](mailto:gabrielwesley4152@gmail.com)**: me conte o problema e eu digo como resolveria.
+
+Desenvolvido por **Gabriel Wesley**: sistemas sob medida, automação e monitoramento. Veja outros projetos no [meu perfil](https://github.com/gabrielwesley4152-GW).
