@@ -4,6 +4,8 @@ Sistema web para recebimento anônimo de denúncias de assédio e irregularidade
 
 > Este projeto foi originalmente desenvolvido como trabalho freelance para uma empresa real. Nomes, unidades e identidade visual foram generalizados nesta versão pública; os templates `.docx` reais e as credenciais não estão incluídos.
 
+![Diagrama: da denúncia anônima ao relatório conclusivo](docs/diagrama.svg)
+
 ## Funcionalidades
 
 - Formulário público de denúncia anônima, com proteção anti-spam (honeypot, limite de tempo de preenchimento, rate limit por IP) e sem qualquer coleta de identificação do denunciante.
